@@ -6,10 +6,10 @@ PET_PATH = Path("data/pet.json")
 README_PATH = Path("README.md")
 
 STAGES = [
-    (0, "egg", "Huevo / Recién Nacido", "assets/1_egg.png"),
-    (24, "baby", "Bebé", "assets/2_baby.png"),
-    (72, "juvenile", "Juvenil", "assets/3_juvenile.png"),
-    (168, "adult", "Adulto", "assets/4_adult.png"),
+    (0, "egg", "Huevo / Recién Nacido", "1_egg.jpg"),
+    (24, "baby", "Bebé", "2_baby.jpg"),
+    (72, "juvenile", "Juvenil", "3_juvenile.jpg"),
+    (168, "adult", "Adulto", "4_adult.jpg"),
 ]
 
 def parse_iso(value: str) -> datetime:
