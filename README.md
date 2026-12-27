@@ -1,7 +1,7 @@
 # Tamagotchi Chocobo — Choco
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kiworamastudios-bit/Tamagotchi-Chocobo/main/1_egg.jpg" alt="Huevo / Recién Nacido">
+  <img src="​1_egg.jpg" alt="Huevo / Recién Nacido">
 </p>
 
 - **Fase:** Huevo / Recién Nacido
