@@ -10,13 +10,14 @@
 
 | Estadística | Barra |
 | :--- | :--- |
-| Hambre | `██████████ 96%` |
-| Felicidad | `██████████ 97%` |
-| Energía | `██████████ 97%` |
-| Salud | `██████████ 100%` |
+| Hambre | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 96%` |
+| Felicidad | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 97%` |
+| Energía | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 97%` |
+| Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 100%` |
 
 ## Cuidar a Choco
 Abre una **Issue** con el título exacto:
+- `[feed]` para darle comida
 - `[play]` para jugar
 - `[sleep]` para dormir
 - `[wake]` para despertar
