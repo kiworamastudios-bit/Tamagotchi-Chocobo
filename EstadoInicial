@@ -1,0 +1,21 @@
+{
+  "name": "Choco",
+  "birthday": "2026-12-27T12:00:00Z",
+  "stage": "egg",
+  "stage_display": "Huevo / Recién Nacido",
+  "age_hours": 0,
+  "stats": {
+    "hunger": 100,
+    "happiness": 100,
+    "energy": 100,
+    "health": 100
+  },
+  "is_sleeping": false,
+  "last_tick": "2026-12-27T12:00:00Z",
+  "last_feed": null,
+  "last_play": null,
+  "total_feedings": 0,
+  "total_plays": 0,
+  "total_sleeps": 0,
+  "last_actor": null
+}
