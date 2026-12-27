@@ -6,13 +6,13 @@
 
 - **Fase:** Huevo / Recién Nacido
 - **Estado:** Radiante ✨
-- **Edad:** 2.5 h
+- **Edad:** 3.4 h
 
 | Estadística | Barra |
 | :--- | :--- |
-| Hambre | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 94%` |
-| Felicidad | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 95%` |
-| Energía | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 95%` |
+| Hambre | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 92%` |
+| Felicidad | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 94%` |
+| Energía | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 93%` |
 | Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 100%` |
 
 ## Cuidar a Choco
