@@ -1,0 +1,24 @@
+name: Tamagotchi Chocobo Life Cycle
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-pet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/tick.py
+      - run: |
+          git config --global user.name "Chocobo Bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add data/pet.json README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "Choco: ciclo de vida actualizado"
+          git push
