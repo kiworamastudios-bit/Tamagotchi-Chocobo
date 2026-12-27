@@ -17,7 +17,6 @@
 
 ## Cuidar a Choco
 Abre una **Issue** con el título exacto:
-- `[feed]` para darle comida
 - `[play]` para jugar
 - `[sleep]` para dormir
 - `[wake]` para despertar
