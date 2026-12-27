@@ -1,0 +1,50 @@
+name: Tamagotchi Chocobo Interact
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  handle-command:
+    if: |
+      startsWith(github.event.issue.title, '[feed]') ||
+      startsWith(github.event.issue.title, '[play]') ||
+      startsWith(github.event.issue.title, '[sleep]') ||
+      startsWith(github.event.issue.title, '[wake]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        run: python scripts/interact.py
+      - run: python scripts/tick.py
+      - run: |
+          git config --global user.name "Chocobo Bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add data/pet.json README.md
+          git diff --quiet && git diff --staged --quiet || git commit -m "Choco: interacción de @${{ github.event.issue.user.login }}"
+          git push
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const pet = JSON.parse(fs.readFileSync('data/pet.json', 'utf8'));
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `¡Gracias @${context.payload.issue.user.login}! **${pet.name}** (${pet.stage_display}) -> Hambre: ${pet.stats.hunger}%, Felicidad: ${pet.stats.happiness}%, Energía: ${pet.stats.energy}%.`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed'
+            });
