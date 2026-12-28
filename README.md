@@ -1,18 +1,18 @@
 # Tamagotchi Chocobo — Choco
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kiworamastudios-bit/Tamagotchi-Chocobo/main/1_egg.jpg" alt="Huevo / Recién Nacido">
+  <img src="https://raw.githubusercontent.com/kiworamastudios-bit/Tamagotchi-Chocobo/main/2_baby.jpg" alt="Bebé">
 </p>
 
-- **Fase:** Huevo / Recién Nacido
+- **Fase:** Bebé
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 23.7 h
+- **Edad:** 24.8 h
 
 | Estadística | Barra |
 | :--- | :--- |
-| Hambre | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 51%` |
-| Felicidad | `🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ 65%` |
-| Energía | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 52%` |
+| Hambre | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 49%` |
+| Felicidad | `🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ 63%` |
+| Energía | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 50%` |
 | Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 100%` |
 
 ## Cuidar a Choco
