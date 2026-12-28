@@ -6,13 +6,13 @@
 
 - **Fase:** Huevo / Recién Nacido
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 22.8 h
+- **Edad:** 23.7 h
 
 | Estadística | Barra |
 | :--- | :--- |
-| Hambre | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 53%` |
-| Felicidad | `🟦🟦🟦🟦🟦🟦🟦⬜⬜⬜ 66%` |
-| Energía | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 54%` |
+| Hambre | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 51%` |
+| Felicidad | `🟦🟦🟦🟦🟦🟦⬜⬜⬜⬜ 65%` |
+| Energía | `🟦🟦🟦🟦🟦⬜⬜⬜⬜⬜ 52%` |
 | Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 100%` |
 
 ## Cuidar a Choco
