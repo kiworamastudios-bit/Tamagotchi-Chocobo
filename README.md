@@ -6,14 +6,14 @@
 
 - **Fase:** Bebé
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 48.8 h
+- **Edad:** 49.9 h
 
 | Estadística | Barra |
 | :--- | :--- |
 | Hambre | `⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 0%` |
-| Felicidad | `🟦🟦🟦⬜⬜⬜⬜⬜⬜⬜ 27%` |
-| Energía | `⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 1%` |
-| Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 97%` |
+| Felicidad | `🟦🟦⬜⬜⬜⬜⬜⬜⬜⬜ 25%` |
+| Energía | `⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 0%` |
+| Salud | `🟦🟦🟦🟦🟦🟦🟦🟦🟦⬜ 91%` |
 
 ## Cuidar a Choco
 Abre una **Issue** con el título exacto:
