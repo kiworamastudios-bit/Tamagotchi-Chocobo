@@ -3,15 +3,15 @@
   "birthday": "2026-12-27T12:00:00Z",
   "stage": "baby",
   "stage_display": "Bebé",
-  "age_hours": 60.7,
+  "age_hours": 61.9,
   "stats": {
     "hunger": 0,
-    "happiness": 11,
+    "happiness": 9,
     "energy": 0,
-    "health": 37
+    "health": 31
   },
   "is_sleeping": false,
-  "last_tick": "2026-12-30T00:39:06Z",
+  "last_tick": "2026-12-30T01:53:29Z",
   "last_feed": null,
   "last_play": null,
   "total_feedings": 0,
