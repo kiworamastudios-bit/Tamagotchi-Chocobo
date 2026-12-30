@@ -6,7 +6,7 @@
 
 - **Fase:** Bebé
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 68.9 h
+- **Edad:** 69.7 h
 
 | Estadística | Barra |
 | :--- | :--- |
