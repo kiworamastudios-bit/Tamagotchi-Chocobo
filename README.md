@@ -1,12 +1,12 @@
 # Tamagotchi Chocobo — Choco
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kiworamastudios-bit/Tamagotchi-Chocobo/main/2_baby.jpg" alt="Bebé">
+  <img src="https://raw.githubusercontent.com/kiworamastudios-bit/Tamagotchi-Chocobo/main/3_juvenile.jpg" alt="Juvenil">
 </p>
 
-- **Fase:** Bebé
+- **Fase:** Juvenil
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 71.6 h
+- **Edad:** 72.7 h
 
 | Estadística | Barra |
 | :--- | :--- |
