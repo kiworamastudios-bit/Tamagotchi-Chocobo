@@ -3,7 +3,7 @@
   "birthday": "2026-12-27T12:00:00Z",
   "stage": "juvenile",
   "stage_display": "Juvenil",
-  "age_hours": 99.7,
+  "age_hours": 100.7,
   "stats": {
     "hunger": 0,
     "happiness": 0,
@@ -11,7 +11,7 @@
     "health": 0
   },
   "is_sleeping": false,
-  "last_tick": "2026-12-31T15:39:59Z",
+  "last_tick": "2026-12-31T16:40:25Z",
   "last_feed": null,
   "last_play": null,
   "total_feedings": 0,
