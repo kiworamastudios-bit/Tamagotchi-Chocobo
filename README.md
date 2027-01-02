@@ -6,7 +6,7 @@
 
 - **Fase:** Juvenil
 - **Estado:** Necesita mimos ⚠️
-- **Edad:** 150.5 h
+- **Edad:** 151.5 h
 
 | Estadística | Barra |
 | :--- | :--- |
